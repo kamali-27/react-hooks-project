@@ -1,0 +1,14 @@
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aqua;
+    height: 20px;
+    width: 700px;
+    color: black;
+}
+.navbar li{
+    list-style: none;
+}
+.navbar li:hover{
+    color: crimson;
+}
